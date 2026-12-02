@@ -50,6 +50,10 @@ Required env: `MEDIAPAYPLUS_BASE_URL`, `MEDIAPAYPLUS_API_KEY`, per-operator conn
 
 14 test files, 69 passing — feature tests for every subscription endpoint (`ConfirmPinGeneration`, `Notification`, `Delivery`, `Rebill`) and every admin report, plus unit tests for the MO/PIN services.
 
+## Hire me
+
+I take fixed-scope payment and billing work in Laravel and PHP on Fiverr: [Stripe webhook and payment fixes for Laravel](https://www.fiverr.com/evgen_2304/integrate-stripe-payments-subscriptions-and-webhooks-in-php-laravel)
+
 ## License
 
 Published for portfolio review. All rights reserved — not licensed for reuse.
